@@ -1,0 +1,5 @@
+<svg width="200" height="48" viewBox="0 0 200 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="48" rx="8" fill="#1F2937"/>
+  <path d="M30 14h8v20h-8V14zm-4 8h4v8h-4v-8zm16 0h4v8h-4v-8zm-8 0h4v8h-4v-8z" fill="#F59E0B"/>
+  <text x="55" y="30" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#F59E0B">Real Estate Pro</text>
+</svg>
